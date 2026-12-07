@@ -48,6 +48,9 @@ PRODUCT_PACKAGES += \
     init.a25x.rc \
     init.a25x.unify.rc
 
+# Installer
+TARGET_ANDROID_INFO_EXTRA_FILE := device/samsung/a25x/configs/installer/android-info-extra.txt
+
 # Nfc
 PRODUCT_PACKAGES += android.hardware.nfc-service.st
 
