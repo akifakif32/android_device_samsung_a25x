@@ -4860,12 +4860,17 @@
     <path name="call_forwarding_primary-mic">
         <!-- AP Rx -> CP Tx upto sifs0 routing is completd in out path -->
         <path name="set-wdma6-32k-16bit-2ch-pdsz2-config" />
+        <path name="set-wdma6-asrc-os-cp" />
         <path name="route-nsrc6-to-wdma6" />
         <path name="route-sifs0-to-nsrc6" />
         <path name="route-sifs0-call-32k-refdata-wdma0" />
+        <path name="set-wdma0-asrc-os-cp" />
         <ctl name="ABOX VDSP4" value="wdma4-capture" />
         <!-- CP Rx -> AP Tx upto wdma4 routing is completed in out path -->
         <ctl name="ABOX VDSP6" value="cpcallfwd-txse-callrec" />
+        <ctl name="ABOX OEM NXP Mode" value="1" />
+        <!-- The reference is the voice of the app itself, not its echo -->
+        <ctl name="ABOX OEM REF LCH MUTE" value="1" />
     </path>
 
     <!-- Factory test paths -->
